@@ -8,7 +8,6 @@ Gain hands-on experience in designing ER diagrams that represent database struct
 
 ---
 
-
 ##  Scenario C: Restaurant Table Reservation & Ordering
 
 ###  Business Context
